@@ -1,6 +1,6 @@
 module github.com/shufo/backlog-cli
 
-go 1.18
+go 1.25.0
 
 require (
 	github.com/urfave/cli/v3 v3.0.0-alpha3
@@ -14,9 +14,9 @@ require (
 	github.com/mattn/go-localereader v0.0.1 // indirect
 	github.com/muesli/ansi v0.0.0-20211018074035-2e021307bc4b // indirect
 	github.com/muesli/cancelreader v0.2.2 // indirect
-	golang.org/x/sync v0.1.0 // indirect
+	golang.org/x/sync v0.21.0 // indirect
 	golang.org/x/term v0.6.0 // indirect
-	golang.org/x/text v0.8.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
 
 require (
